@@ -3,6 +3,8 @@
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Framework](https://img.shields.io/badge/Framework-NIST_CSF_2.0-darkblue)
 
+[Lab 05 Walkthrough Video](https://www.loom.com/share/9196ab3fb6c546bab79c51a54b7eb84b)
+
 Without governance, anyone on a team can grant access, deploy oversized servers, and run up costs that go unnoticed until the invoice arrives. This lab sets up and tests three Azure controls that prevent or catch those problems:
 
 | Question | Control | What I configured |
